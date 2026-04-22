@@ -9,48 +9,75 @@ import Metrics from "@/components/Metrics";
 import PeerProof from "@/components/PeerProof";
 import Industries from "@/components/Industries";
 import Partners from "@/components/Partners";
+import FAQ from "@/components/FAQ";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export default function Home() {
   return (
-    <main className="bg-[#030B18]">
+    <>
       <Navbar />
 
-      {/* 1. Immediate hook — zero-hardware, 5-day promise */}
+      {/* 1. Hook — zero-hardware, 5-day promise (no scroll-reveal: must be immediately visible) */}
       <Hero />
 
       {/* 2. Kill objections before they form */}
-      <Differentiators />
+      <ScrollReveal>
+        <Differentiators />
+      </ScrollReveal>
 
-      {/* 3. Social proof — who's already using this */}
-      <LogoStrip />
+      {/* 3. Social proof — who's already in production */}
+      <ScrollReveal delay={50}>
+        <LogoStrip />
+      </ScrollReveal>
 
       {/* 4. What the agents actually do */}
-      <AgentsShowcase />
+      <ScrollReveal>
+        <AgentsShowcase />
+      </ScrollReveal>
 
-      {/* 5. How deployment actually works — week one */}
-      <HowItWorks />
+      {/* 5. Week-one implementation clarity */}
+      <ScrollReveal>
+        <HowItWorks />
+      </ScrollReveal>
 
       {/* 6. The unified platform behind all agents */}
-      <Platform />
+      <ScrollReveal>
+        <Platform />
+      </ScrollReveal>
 
       {/* 7. Real numbers from real plants */}
-      <Metrics />
+      <ScrollReveal>
+        <Metrics />
+      </ScrollReveal>
 
       {/* 8. Peer proof — talk to the plants directly */}
-      <PeerProof />
+      <ScrollReveal>
+        <PeerProof />
+      </ScrollReveal>
 
       {/* 9. Industries served */}
-      <Industries />
+      <ScrollReveal>
+        <Industries />
+      </ScrollReveal>
 
       {/* 10. Investors, cloud partners, team pedigree */}
-      <Partners />
+      <ScrollReveal>
+        <Partners />
+      </ScrollReveal>
 
-      {/* 11. ROI calculator + low-commitment first step */}
-      <CTASection />
+      {/* 11. Objection handling — every plant head question answered */}
+      <ScrollReveal>
+        <FAQ />
+      </ScrollReveal>
+
+      {/* 12. ROI calculator + low-commitment first step */}
+      <ScrollReveal>
+        <CTASection />
+      </ScrollReveal>
 
       <Footer />
-    </main>
+    </>
   );
 }
